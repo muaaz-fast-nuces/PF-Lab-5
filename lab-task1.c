@@ -24,7 +24,7 @@ int main() {
             return 0;
         }
 
-        if (sympton_code == 10) {
+        else if (sympton_code == 10) {
             printf("Check power adapter and battery connections. Try a different power outlet. Remove battery and hold power button for 30 seconds.\n");
         } else if (sympton_code == 11) {
             printf("Clean fans and ensure proper ventilation. Check for dust accumulation. Use a cooling pad. Monitor CPU usage.\n");
@@ -42,11 +42,13 @@ int main() {
             return 0;
         }
 
-        if (sympton_code == 20) {
+        else if (sympton_code == 20) {
             printf("Run battery calibration tool and check for background apps. Reduce screen brightness. Disable unnecessary connectivity features.\n");
-        } else if (sympton_code == 21) {
+        } 
+        else if (sympton_code == 21) {
             printf("Check SIM card and network settings. Toggle airplane mode. Update carrier settings. Check for network outages.\n");
-        } else if (sympton_code == 22) {
+        }
+        else if (sympton_code == 22) {
             printf("Perform screen calibration test. Clean screen surface. Restart device. Check for software updates.\n");
         }
 
@@ -60,11 +62,13 @@ int main() {
             return 0;
         }
 
-        if (sympton_code == 30) {
+        else if (sympton_code == 30) {
             printf("Check ISP status and router cables. Restart modem and router. Check WAN connection settings. Verify internet subscription.\n");
-        } else if (sympton_code == 31) {
+        }
+        else if (sympton_code == 31) {
             printf("Reposition router and check antenna connections. Reduce interference from other devices. Change Wi-Fi channel. Consider range extender.\n");
-        } else if (sympton_code == 32) { 
+        }
+        else if (sympton_code == 32) { 
             printf("Check MAC filtering and DHCP settings. Verify Wi-Fi password. Restart connecting device. Check for IP conflicts.\n");
         }
     }
